@@ -20,6 +20,7 @@ jobs:
           python-version: '3.12'
       - run: pip install --require-hashes -r requirements-dev.lock
       - run: pip install --no-deps -e .
+      - run: python -m pip check
       - run: pytest
       - name: HTTP protocol smoke and eval pipeline (local fixture)
         run: python scripts/protocol-smoke.py
