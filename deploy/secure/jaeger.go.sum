@@ -749,6 +749,8 @@ go.opentelemetry.io/collector/config/confighttp v0.163.0 h1:NZWIXcxNgc8NQNJ1mB4j
 go.opentelemetry.io/collector/config/confighttp v0.163.0/go.mod h1:/dZNZWVXMatiCM/Erecq5aGxlrumR4ucXSk1RrcHYmI=
 go.opentelemetry.io/collector/config/confighttp v0.164.0 h1:bBpvm/bWDT7yxfNflH9hHA7zGkkTTHwivCWyjkIID9M=
 go.opentelemetry.io/collector/config/confighttp v0.164.0/go.mod h1:KK+vTRrBCiurH7a4WpKCanNkrqkpyJzoFmQ4BngtZS8=
+go.opentelemetry.io/collector/config/confighttp v1.71.0 h1:9vXS86t/lrFE6FveqL4IesmmZihMH9VIJ7om6Iekgow=
+go.opentelemetry.io/collector/config/confighttp v1.71.0/go.mod h1:RDwXHvep/sM22qvTg5nxM18S82FSqn4iBedMRMv431w=
 go.opentelemetry.io/collector/config/confighttp/xconfighttp v0.163.0 h1:6sBn5Q8fZn7OjWzVRhdcCUZYNTdKrfWtNC3CA7EHg7o=
 go.opentelemetry.io/collector/config/confighttp/xconfighttp v0.163.0/go.mod h1:yEr9nQTqIFx4q9/MlDnGTgl2Lk8tLqafQbUU26o/y4Q=
 go.opentelemetry.io/collector/config/configmiddleware v1.69.0 h1:mgulrjsj+H9U+qPXNNbomyTdRBuJgsZhz0ev4ThrZeA=
