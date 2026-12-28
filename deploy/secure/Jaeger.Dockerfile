@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.7
-FROM golang:1.27.3-bookworm AS build
+FROM golang:1.27.5-bookworm@sha256:d545147393d9f53226bb60624f0f53a6173493c9d3eb456ec800e15b9152036e AS build
 WORKDIR /src
 ADD --checksum=sha256:4e5d862c6364a901ecbd8d6632ccc9bd7d2defd48f4a6affa094dbaab5d6dd8f https://github.com/jaegertracing/jaeger/archive/d723f91447f29a345c288f37eb8d1ce7807bc0be.tar.gz /tmp/source.tar.gz
 RUN tar -xzf /tmp/source.tar.gz --strip-components=1 -C /src
